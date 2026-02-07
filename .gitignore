@@ -1,0 +1,15 @@
+node_modules/
+.env
+accounts.json
+wallet.json
+tokens.json
+database.json
+session/
+*.log
+.device_cache.json
+setup_github.bat
+*.har
+new bot.md
+HAR_ANALYSIS.md
+ON_CHAIN_ANALYSIS.md
+sipal_ui.js
